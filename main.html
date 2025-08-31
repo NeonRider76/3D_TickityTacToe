@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html>
+    <audio id="backgroundMusic" src="menuScreenBackground.mp3"  loop></audio> <!--autoplay doesn't work in modern browsers so I made it start when you click anywhere-->
+
+<href>
+    <!-- I am linking to the style sheet -->
+    <link rel="styleSheet" href="Style.css">
+</href>
+
+<head>
+    
+    <title>3D Ultimate Tic Tac Toe</title>
+    <link rel="icon" type="image/x-icon" href="favicon.png">
+    <div style="display: flex; flex-direction: column; align-items: center;">
+        <h1>3D Tickity Tac Toe</h1>
+    </div>
+</head>
+
+<body>
+    <script src="UltimateTicTacToe.js"> defer</script>
+
+    <div id='start' style="display: flex; flex-direction: column; align-items: center; margin-top: 3%; ">
+        <a href="GameScreen.html"><button id="startText"
+                style=" width: 30vw; height: 10vw; font-size: 7vw; text-align: center; font-family: tuesdayStory; vertical-align: middle;">Start</button></a>
+    </div>
+    <div style="display: flex; flex-direction: column; align-items: center;">
+        <div style="display: flex;">
+            <h3 style="float: left;">Volume:</h3>
+            <div class="sliderContainer" style="margin-left:1% ;display: flex; align-items: center;">
+                <!-- volume slider-->
+                <input type="range" min="0" max="100" value="0" oninput="updateVolume(this.value)" onclick="playBackgroundMusic()">
+            </div>
+        </div>
+        <a href="Rules.html"><button style="width: 15vw; height: 5vw; font-size: 2vw; font-family: 'caveat';">How to
+                Play</button></a>
+    </div>
+
+
+
+    <script src="music.js"></script>
+    <!--link to js for updating slider-->
+
+
+
+
+</body>
+
+<div id="credits" style="display: flex; flex-direction: column; align-items: center;">
+    <h2 style="margin-bottom: 0;">Credits:</h2>
+    <h3 style="font-size: 1rem; text-align: center; margin-top: 0%;">
+        Music Credits; Carefree Kevin MacLeod (incompetech.com)
+        <br>
+        Licensed under Creative Commons: By Attribution 4.0 License
+        Music promoted on <a href="https://www.chosic.com/free-music/all/"
+            style="color: #b62e30; text-decoration: none;">chosic.com</a>
+    </h3>
+    <a href="https://www.flaticon.com/free-icons/sketch" title="sketch icons"
+        style="color: #b62e30; text-decoration: none;">Sketch icons created by Freepik - Flaticon</a>
+    <h3 style="font-size: 1rem;">Sound Effect from
+        <a href="https://pixabay.com/sound-effects/?utm_source=link-attribution&utm_medium=referral&utm_campaign=music&utm_content=69656"
+            style="color: #b62e30; text-decoration: none;">Pixabay</a>
+    </h3>
+    <h3 style="font-size: 1rem;">Original game concept developed by; Jia Di Li</h3>
+
+</div>
+
+</html>

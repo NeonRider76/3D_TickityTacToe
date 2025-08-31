@@ -1,0 +1,1181 @@
+<html>
+    <audio id="backgroundMusic" src="backgroundMusic.mp3"  loop></audio> <!--autoplay doesn't work in modern browsers so I made it start when you click anywhere-->
+    <audio id="buttonSound" src="button.mp3"></audio>
+<href>
+    <!-- I am linking to the style sheet -->
+    <link rel="styleSheet" href="Style.css">
+</href>
+
+<head >
+    <title>3D Ultimate Tic Tac Toe</title>
+    <div style="display: flex; flex-direction: column; align-items: center;">
+    <h1 style="font-size: 7rem;">3D Tickity Tac Toe</h1>
+</div>
+</head>
+
+ <!-- changing the background image for each screen-->
+<body style="background-image: url('bg1.jpeg'); background-repeat: no-repeat;
+background-attachment: scroll;
+background-size: cover;">
+   
+
+<p class = 'playerMove' style="display: flex; flex-direction: column; align-items: center; margin-top: 2%;">Player x 's move</p>
+
+<div class="gameBoard">
+    <!--I can't seem to find a way to map an interactive element in html to the multidimensional array I created for the boards, It seems I will have to brute force it-->
+        <div class="dimension" id="0">
+        <div class="smallSquare" identifier="topLeft">
+            <table>
+                <tr>
+                    <td>
+                        <input class="cell" type="button" identifier="0 0">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="0 1">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="0 2">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="cell" type="button" identifier="1 0">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="1 1">
+                    </td>
+
+                    <td>
+                        <input class="cell" type="button" identifier="1 2">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="cell" type="button" identifier="2 0">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="2 1">
+                    </td>
+
+                    <td>
+                        <input class="cell" type="button" identifier="2 2">
+                    </td>
+                </tr>
+            </table>
+
+
+        </div>
+        <div class="smallSquare" identifier="topMiddle">
+            <table>
+                <tr>
+                    <td>
+                        <input class="cell" type="button" identifier="0 0">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="0 1">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="0 2">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="cell" type="button" identifier="1 0">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="1 1">
+                    </td>
+
+                    <td>
+                        <input class="cell" type="button" identifier="1 2">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="cell" type="button" identifier="2 0">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="2 1">
+                    </td>
+
+                    <td>
+                        <input class="cell" type="button" identifier="2 2">
+                    </td>
+                </tr>
+            </table>
+
+
+        </div>
+
+        <div class="smallSquare" identifier="topRight">
+            <table>
+                <tr>
+                    <td>
+                        <input class="cell" type="button" identifier="0 0">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="0 1">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="0 2">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="cell" type="button" identifier="1 0">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="1 1">
+                    </td>
+
+                    <td>
+                        <input class="cell" type="button" identifier="1 2">
+                    </td>
+                </tr>
+                <tr>
+                    <td>
+                        <input class="cell" type="button" identifier="2 0">
+                    </td>
+                    <td>
+                        <input class="cell" type="button" identifier="2 1">
+                    </td>
+
+                    <td>
+                        <input class="cell" type="button" identifier="2 2">
+                    </td>
+                </tr>
+            </table>
+        </div>
+        <tr>
+
+            <div class="smallSquare" identifier="middleLeft">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+
+            </div>
+            <div class="smallSquare" identifier="middleMiddle">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+
+            </div>
+            <div class="smallSquare" identifier="middleRight">
+
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+            </div>
+            <div class="smallSquare" identifier="bottomLeft">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+
+            </div>
+            <div class="smallSquare" identifier="bottomMiddle">
+
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+            </div>
+            <div class="smallSquare" identifier="bottomRight">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+            </div>
+        </tr>
+        </div>
+        <br>
+
+        <div class="dimension" id="1">
+            <div class="smallSquare" identifier="topLeft">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+
+            </div>
+            <div class="smallSquare" identifier="topMiddle">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+
+            </div>
+
+            <div class="smallSquare" identifier="topRight">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <tr>
+
+                <div class="smallSquare" identifier="middleLeft">
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+
+                </div>
+                <div class="smallSquare" identifier="middleMiddle">
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+
+                </div>
+                <div class="smallSquare" identifier="middleRight">
+
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+                </div>
+                <div class="smallSquare" identifier="bottomLeft">
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+
+                </div>
+                <div class="smallSquare" identifier="bottomMiddle">
+
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+                </div>
+                <div class="smallSquare" identifier="bottomRight">
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+                </div>
+            </tr>
+
+        </div>
+        <br>
+        <div class="dimension" id="2">
+            <div class="smallSquare" identifier="topLeft">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+
+            </div>
+            <div class="smallSquare" identifier="topMiddle">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+
+
+            </div>
+
+            <div class="smallSquare" identifier="topRight">
+                <table>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="0 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 1">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="0 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="1 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="1 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="1 2">
+                        </td>
+                    </tr>
+                    <tr>
+                        <td>
+                            <input class="cell" type="button" identifier="2 0">
+                        </td>
+                        <td>
+                            <input class="cell" type="button" identifier="2 1">
+                        </td>
+
+                        <td>
+                            <input class="cell" type="button" identifier="2 2">
+                        </td>
+                    </tr>
+                </table>
+            </div>
+            <tr>
+
+                <div class="smallSquare" identifier="middleLeft">
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+
+                </div>
+                <div class="smallSquare" identifier="middleMiddle">
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+
+                </div>
+                <div class="smallSquare" identifier="middleRight">
+
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+                </div>
+                <div class="smallSquare" identifier="bottomLeft">
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+
+                </div>
+                <div class="smallSquare" identifier="bottomMiddle">
+
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+                </div>
+                <div class="smallSquare" identifier="bottomRight">
+                    <table>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="0 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 1">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="0 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="1 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="1 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="1 2">
+                            </td>
+                        </tr>
+                        <tr>
+                            <td>
+                                <input class="cell" type="button" identifier="2 0">
+                            </td>
+                            <td>
+                                <input class="cell" type="button" identifier="2 1">
+                            </td>
+
+                            <td>
+                                <input class="cell" type="button" identifier="2 2">
+                            </td>
+                        </tr>
+                    </table>
+
+                </div>
+            </tr>
+        </div>
+</div>
+<div style="display: flex; justify-content: space-between; margin-left: 8%; margin-right: 8%; ">
+<h3>Dimension 1</h3>
+<h3>Dimension 2</h3>
+<h3>Dimension 3</h3>
+</div>
+<div style="display: flex; flex-direction: column;">
+<div style="display: flex; align-items: center; height: 2rem;">
+    <h3 style="float: left;">Volume:</h3>
+    <div class="sliderContainer" style="margin-left:1% ;display: flex; align-items: center;"> <!-- volume slider-->
+    <input type="range" min="0" max="100" value="0" oninput="updateVolume(this.value)" onclick="playBackgroundMusic()">
+    </div>
+</div>
+<div style="display: flex; align-items: center; height: 2rem; margin-top: 1rem;">
+    <h3 style="float: left;">Sound Effects: </h3>
+    <button style="margin-left:1% ; background-image: url('soundEffectOn.png');" class ='soundEffects' onclick="disableSoundEffects()"> </button>
+</div>
+</div>
+<div style="display: flex; flex-direction: row-reverse;">
+<div class="overlay" id ="pause" onclick="pauseoff(); pauseSound()">
+    <div class="overlayText">Game Paused</div>
+  </div>
+  <div class="overlay" id ="winScreen" onclick="pauseoff(); pauseSound(); winScreenOff()">
+    <p id = 'winner' class="overlayText"></p>
+  </div>
+
+<button onclick="pauseOn(); playButtonSound(); pauseSound()">Pause</button>
+
+<a href="main.html"> <button onclick="playButtonSound()">Main Menu</button></a>
+<a href="Rules.html"> <button onclick="playButtonSound()">Rules</button></a>
+</div>
+
+</body>
+<script src="music.js">defer</script>
+<script src="UltimateTicTacToe.js"> defer </script> <!--I realised that the javascript when added to html like this is executed as it reads it, so I need to have this at the end for it to work, I also use defer to ensure that happens-->
+</html>

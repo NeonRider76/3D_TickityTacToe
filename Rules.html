@@ -1,0 +1,45 @@
+<html>
+
+<head>
+
+    <href>
+        <!-- I am linking to the style sheet -->
+        <link rel="styleSheet" href="Style.css">
+    </href>
+</head>
+
+<body style="background-image: url('bg4.jpeg'); background-repeat: no-repeat;
+background-attachment: scroll;
+background-size: cover;">
+    <h1 style="margin: 3%;">Rules</h1>
+
+    <div style="display: flex; flex-direction: column">
+        <div id="rules" style="flex: 1;">
+            <p>If you are familiar with ultimate tic tac toe then this game should be fairly straight forward.
+                You have 3 9x9 boards representing the 3 dimensions,</p>
+            <img src="3Dimension.png" style="width: 100%;">
+            <p> the first move can be anywhere but each consequent move is played in the square based on the move
+                before,
+                i.e. if you played in the top left square in any of the small boards then the next move has to be in top
+                left big
+                board of one of the other two 2 dimensions. This also means that the opponent can't play in your same
+                dimension as you in their move. </p>
+            <p>
+                If you win a small board then you can still play in the empty square in it, however, the objective is to
+                win a large board by winning 3 small boards. The 3D component comes
+                into play here; you can win 3 dimensionally if you get, for example, the top left square in dimension 1,
+                middle square in
+                dimension 2 and bottom right square in dimension 3. </p>
+            <p>Good luck and make sure to think a few moves ahead!</p>
+
+        </div>
+        <br>
+        <div style="display: flex; flex-direction: column; align-items: center;">
+            <img src="rules.jpeg" alt="Original rules image" style="width: 40%; margin-right: 3%;">
+            <h3 style="margin-right: 3%;">The original rules written by Jia Di Li</h3>
+        </div>
+    </div>
+    <a href="main.html"> <button onclick="playButtonSound()">Main Menu</button></a>
+</body>
+
+</html>
